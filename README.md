@@ -9,4 +9,4 @@
 - `pin`
 
 ## Summary
-- Task remains incompleted as there are some issues that I have faced while applying GSAP and I need to go through the lesson one more time
+- I have completed the task and the task is that while animation on text is being performed it stays stationary until animation completes.
